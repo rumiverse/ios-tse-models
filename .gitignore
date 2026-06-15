@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+speakerbeam/
+exports/
+out_pytorch.wav
+out_coreml.wav
+test_data/
+.DS_Store
